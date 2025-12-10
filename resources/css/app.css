@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/*
+|--------------------------------------------------------------------------
+| Tailwind base stylesheet
+|--------------------------------------------------------------------------
+|
+| This file is the entrypoint for Tailwind. The `@tailwind` directives
+| inject Tailwind's base, component and utility styles. Add your custom
+| styles below these directives.
+*/
+
+/* Example custom font variable (optional) */
+:root {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system,
+        'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
