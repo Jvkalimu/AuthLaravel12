@@ -16,7 +16,7 @@
                 </li>
             </ul>
             <a href="{{route('login')}}">
-                    <box-icon type='solid' name='user-circle'></box-icon>
+                    <box-icon class="fill-white" type='solid' name='user-circle'></box-icon>
             </a>
     </nav>
     <div>

@@ -55,7 +55,7 @@ class AuthController extends Controller
             'password'=>Hash::make($request->password)
         ]);
 
-        return back()->with('success','You have sined successfully.');
+        return back()->with('success','You have signed successfully.');
 
     }
 
