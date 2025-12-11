@@ -6,6 +6,8 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use App\Models\User;
+use App\Mail\welcomeEmail;
+use Illuminate\Support\Facades\Mail;
 
 
 class AuthController extends Controller
@@ -49,11 +51,12 @@ class AuthController extends Controller
             'password'=>'required|string|min:6|confirmed'
         ]);
 
-        User::create([
+        $user = User::create([
             'name'=>$request->name,
             'email'=>$request->email,
             'password'=>Hash::make($request->password)
         ]);
+        Mail::to($user->email)->send(new welcomeEmail($user));
 
         return back()->with('success','You have signed successfully.');
 
